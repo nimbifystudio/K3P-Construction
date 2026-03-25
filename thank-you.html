@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Thank You | K3P Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .thankyou-section {
+      min-height: calc(100vh - var(--header-height));
+      display: flex; align-items: center; justify-content: center;
+      padding: var(--space-xxl) var(--container-pad);
+      text-align: center;
+    }
+    .thankyou-icon {
+      width: 72px; height: 72px;
+      border: 2px solid var(--color-gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto var(--space-lg);
+      color: var(--color-gold);
+    }
+  </style>
+</head>
+<body>
+  <div style="padding-top:var(--header-height);">
+    <section class="thankyou-section">
+      <div style="max-width:540px;">
+        <div class="thankyou-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <span class="eyebrow">Message Received</span>
+        <h1 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:var(--space-sm);">Thank You for Reaching Out</h1>
+        <p style="margin:0 auto var(--space-lg);font-size:1.05rem;">We've received your request and will be in touch within one business day to discuss your project. We look forward to talking with you.</p>
+        <div style="display:flex;gap:var(--space-sm);justify-content:center;flex-wrap:wrap;">
+          <a href="index.html" class="btn btn--primary">Back to Home</a>
+          <a href="projects.html" class="btn btn--secondary">View Our Projects</a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

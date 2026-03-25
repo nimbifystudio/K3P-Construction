@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="K3P Construction services — kitchen, bathroom, basement, flooring, painting, and general contracting in Montreal." />
+  <title>Services | K3P Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* HERO IMAGE: Replace assets/hero-services.jpg */
+    .page-hero-bg { background-image: url('assets/hero-services.jpg'); }
+
+    .service-detail-block {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl); align-items: center;
+      padding: var(--space-xl) 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .service-detail-block:last-child { border-bottom: none; }
+    .service-detail-block:nth-child(even) .service-detail-text { order: -1; }
+    .service-detail-img {
+      aspect-ratio: 4/3; border-radius: var(--radius-md);
+      overflow: hidden; background: var(--color-bg-alt); position: relative;
+    }
+    .service-detail-img img { width:100%; height:100%; object-fit:cover; transition: transform .5s ease; }
+    .service-detail-img:hover img { transform: scale(1.03); }
+    .service-detail-img .img-placeholder { position:absolute; inset:0; min-height:0; }
+    @media (max-width: 768px) {
+      .service-detail-block { grid-template-columns: 1fr; }
+      .service-detail-block:nth-child(even) .service-detail-text { order: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="page-hero" aria-label="Services">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content reveal">
+        <span class="eyebrow">What We Offer</span>
+        <h1>Premium Services,<br>Delivered Right</h1>
+        <p>From targeted room renovations to full-home transformations, K3P brings the same quality to every scope of work.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="section" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="eyebrow reveal">Our Expertise</span>
+        <h2 id="services-heading" class="reveal reveal-delay-1">Everything Under One Roof</h2>
+        <div class="divider divider--center reveal reveal-delay-2"></div>
+        <p class="reveal reveal-delay-2">We offer a full range of residential renovation and contracting services — handled by a single, coordinated team.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img src="assets/service-kitchen.jpg" alt="Kitchen renovation" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/></svg></div>
+            <h3>Kitchen Renovations</h3>
+            <p>Custom cabinet design, countertop installation, backsplash tiling, layout redesign, and full kitchen builds — crafted to how you actually live and cook.</p>
+            <a href="#kitchen" class="card-link">Details →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img">
+            <img src="assets/service-bathroom.jpg" alt="Bathroom renovation" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M4 12V8a4 4 0 0 1 8 0M20 12v8H4v-8"/></svg></div>
+            <h3>Bathroom Renovations</h3>
+            <p>Walk-in showers, freestanding tubs, tile surround, vanities, lighting, and full bathroom gut renovations. We handle all trades in-house.</p>
+            <a href="#bathroom" class="card-link">Details →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img">
+            <img src="assets/service-basement.jpg" alt="Basement finishing" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="16 2 12 7 8 2"/></svg></div>
+            <h3>Basement Finishing</h3>
+            <p>Transform unfinished or dated basement space into a functional extension of your home — family room, office, gym, or secondary suite.</p>
+            <a href="#basement" class="card-link">Details →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img src="assets/service-interior.jpg" alt="Interior renovation" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h3>Interior Renovations</h3>
+            <p>Full interior transformations including open-concept conversions, room additions, partition removal, millwork, and trim upgrades.</p>
+            <a href="contact.html" class="card-link">Get a Quote →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img">
+            <img src="assets/service-flooring.jpg" alt="Flooring installation" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="9" height="9" rx="1"/><rect x="13" y="2" width="9" height="9" rx="1"/><rect x="2" y="13" width="9" height="9" rx="1"/><rect x="13" y="13" width="9" height="9" rx="1"/></svg></div>
+            <h3>Flooring</h3>
+            <p>Hardwood, engineered wood, tile, luxury vinyl plank, and more. Supply and installation available. We work with existing subfloor or start fresh.</p>
+            <a href="contact.html" class="card-link">Get a Quote →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img">
+            <img src="assets/service-painting.jpg" alt="Painting service" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/></svg></div>
+            <h3>Painting</h3>
+            <p>Interior painting done properly — surfaces prepared, edges sharp, and finished with premium paints. No cutting corners on prep work.</p>
+            <a href="contact.html" class="card-link">Get a Quote →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img src="assets/service-contracting.jpg" alt="General contracting" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+            <h3>General Contracting</h3>
+            <p>Full general contracting for larger residential and small commercial projects — permits, coordination, scheduling, and quality control managed by K3P.</p>
+            <a href="contact.html" class="card-link">Get a Quote →</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img">
+            <img src="assets/service-custom.jpg" alt="Custom projects" data-label="Service Photo"
+              onerror="this.style.display='none'; this.parentNode.querySelector('.img-placeholder').style.display='flex';" />
+            <div class="img-placeholder" style="display:none;">Service Photo</div>
+          </div>
+          <div class="service-card-body">
+            <div class="icon-block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <h3>Custom Projects</h3>
+            <p>Have something specific in mind that doesn't fit a standard category? We handle unique, custom, and complex scopes — let's talk through your vision.</p>
+            <a href="contact.html" class="card-link">Let's Talk →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE DETAIL DEEP-DIVES -->
+  <section class="section section--alt" aria-label="Service details">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="eyebrow reveal">In Depth</span>
+        <h2 class="reveal reveal-delay-1">What Each Service Includes</h2>
+        <div class="divider divider--center reveal reveal-delay-2"></div>
+      </div>
+
+      <div class="service-detail-block" id="kitchen">
+        <div class="service-detail-img reveal">
+          <img src="assets/service-kitchen.jpg" alt="Kitchen renovation" data-label="Service Photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="img-placeholder" style="display:none;">Service Photo</div>
+        </div>
+        <div class="service-detail-text reveal reveal-delay-1">
+          <span class="eyebrow">Service</span>
+          <h3 style="font-family:var(--font-display);font-size:1.7rem;margin-bottom:.75rem;">Kitchen Renovations</h3>
+          <p>A kitchen renovation is one of the highest-impact investments you can make in your home. We handle every element — from layout planning and cabinetry to countertop fabrication, backsplash installation, and appliance integration.</p>
+          <div class="service-tags" style="margin-top:1.2rem;margin-bottom:1.5rem;">
+            <span class="service-tag">Cabinet Design</span>
+            <span class="service-tag">Countertops</span>
+            <span class="service-tag">Backsplash</span>
+            <span class="service-tag">Plumbing</span>
+            <span class="service-tag">Electrical</span>
+            <span class="service-tag">Layout Redesign</span>
+          </div>
+          <a href="contact.html" class="btn btn--outline-gold btn--sm">Get a Quote</a>
+        </div>
+      </div>
+
+      <div class="service-detail-block" id="bathroom">
+        <div class="service-detail-img reveal">
+          <img src="assets/service-bathroom.jpg" alt="Bathroom renovation" data-label="Service Photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="img-placeholder" style="display:none;">Service Photo</div>
+        </div>
+        <div class="service-detail-text reveal reveal-delay-1">
+          <span class="eyebrow">Service</span>
+          <h3 style="font-family:var(--font-display);font-size:1.7rem;margin-bottom:.75rem;">Bathroom Renovations</h3>
+          <p>From a simple fixture refresh to a complete gut renovation, we bring precision and quality to every bathroom project. Tile work, waterproofing, vanity installation, and all plumbing and electrical are handled by our vetted in-house trades.</p>
+          <div class="service-tags" style="margin-top:1.2rem;margin-bottom:1.5rem;">
+            <span class="service-tag">Tile &amp; Stone</span>
+            <span class="service-tag">Walk-in Showers</span>
+            <span class="service-tag">Custom Vanities</span>
+            <span class="service-tag">Heated Floors</span>
+            <span class="service-tag">Plumbing</span>
+          </div>
+          <a href="contact.html" class="btn btn--outline-gold btn--sm">Get a Quote</a>
+        </div>
+      </div>
+
+      <div class="service-detail-block" id="basement">
+        <div class="service-detail-img reveal">
+          <img src="assets/service-basement.jpg" alt="Basement finishing" data-label="Service Photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="img-placeholder" style="display:none;">Service Photo</div>
+        </div>
+        <div class="service-detail-text reveal reveal-delay-1">
+          <span class="eyebrow">Service</span>
+          <h3 style="font-family:var(--font-display);font-size:1.7rem;margin-bottom:.75rem;">Basement Finishing</h3>
+          <p>An unfinished basement is square footage you're not using. We help you turn it into liveable space — properly insulated, framed, drywalled, and finished to the same standard as the rest of your home.</p>
+          <div class="service-tags" style="margin-top:1.2rem;margin-bottom:1.5rem;">
+            <span class="service-tag">Framing</span>
+            <span class="service-tag">Insulation</span>
+            <span class="service-tag">Drywall</span>
+            <span class="service-tag">Lighting</span>
+            <span class="service-tag">Flooring</span>
+            <span class="service-tag">Bathroom Add-on</span>
+          </div>
+          <a href="contact.html" class="btn btn--outline-gold btn--sm">Get a Quote</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" aria-labelledby="process-services">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="eyebrow reveal">How We Work</span>
+        <h2 id="process-services" class="reveal reveal-delay-1">Our Process, Simplified</h2>
+        <div class="divider divider--center reveal reveal-delay-2"></div>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal"><div class="step-number">01</div><h3 class="step-title">Consultation</h3><p class="step-desc">We meet, review the space, and listen to your vision and budget. No charge, no commitment.</p></div>
+        <div class="process-step reveal reveal-delay-1"><div class="step-number">02</div><h3 class="step-title">Detailed Quote</h3><p class="step-desc">A clear written quote with material options, labour breakdown, and an honest timeline.</p></div>
+        <div class="process-step reveal reveal-delay-2"><div class="step-number">03</div><h3 class="step-title">Execution</h3><p class="step-desc">Work begins on your confirmed start date. You're kept informed with regular updates.</p></div>
+        <div class="process-step reveal reveal-delay-3"><div class="step-number">04</div><h3 class="step-title">Completion</h3><p class="step-desc">Final walkthrough, any adjustments, and a clean handover — with post-project support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-label="Call to action">
+    <div class="container">
+      <span class="eyebrow reveal">Start Today</span>
+      <h2 class="reveal reveal-delay-1">Tell Us About Your Project</h2>
+      <p class="reveal reveal-delay-2">Whether you need a complete renovation or a targeted upgrade, K3P is ready to give you a clear, honest quote with no pressure.</p>
+      <div class="btn-group reveal reveal-delay-3">
+        <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Quote</a>
+        <a href="projects.html" class="btn btn--secondary-light btn--lg">See Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

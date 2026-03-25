@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="K3P Construction project portfolio — kitchen renovations, bathrooms, basements, and more across Montreal." />
+  <title>Projects | K3P Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* HERO IMAGE: Replace assets/hero-projects.jpg */
+    .page-hero-bg { background-image: url('assets/hero-projects.jpg'); }
+  </style>
+</head>
+<body>
+
+  <section class="page-hero" aria-label="Our Projects">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h1>The Work We're Proud Of</h1>
+        <p>Each project is a reflection of the homeowner's vision — and our commitment to delivering it at the highest standard.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS GRID with filters -->
+  <section class="section" aria-labelledby="projects-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="eyebrow reveal">All Projects</span>
+        <h2 id="projects-heading" class="reveal reveal-delay-1">Recent Work</h2>
+        <div class="divider reveal reveal-delay-2"></div>
+      </div>
+
+      <!-- Filters — JS (main.js) handles filtering by data-category -->
+      <div class="projects-filters reveal" role="group" aria-label="Filter by category">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+        <button class="filter-btn" data-filter="bathroom">Bathrooms</button>
+        <button class="filter-btn" data-filter="basement">Basements</button>
+        <button class="filter-btn" data-filter="interior">Interiors</button>
+        <button class="filter-btn" data-filter="custom">Custom</button>
+      </div>
+
+      <!-- EDIT: Project cards — update titles, tags, locations, images -->
+      <!-- IMAGE: assets/project-1.jpg through project-9.jpg -->
+      <div class="projects-grid">
+
+        <a href="project-detail.html" class="project-card reveal" data-category="kitchen">
+          <img class="project-card-img" src="assets/project-1.jpg" alt="Modern open kitchen" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Kitchen</span>
+            <h3>Contemporary Open Kitchen</h3>
+            <span class="project-card-meta">Plateau-Mont-Royal · 2024</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-1" data-category="bathroom">
+          <img class="project-card-img" src="assets/project-2.jpg" alt="Spa-style bathroom" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Bathroom</span>
+            <h3>Spa-Inspired Master Bath</h3>
+            <span class="project-card-meta">Westmount · 2024</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-2" data-category="basement">
+          <img class="project-card-img" src="assets/project-3.jpg" alt="Finished basement" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Basement</span>
+            <h3>Family Room &amp; Home Office</h3>
+            <span class="project-card-meta">Laval · 2023</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal" data-category="interior">
+          <img class="project-card-img" src="assets/project-4.jpg" alt="Open concept living" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Interior</span>
+            <h3>Open Concept Living Space</h3>
+            <span class="project-card-meta">NDG · 2023</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-1" data-category="kitchen">
+          <img class="project-card-img" src="assets/project-5.jpg" alt="Galley kitchen" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Kitchen</span>
+            <h3>Transitional Galley Kitchen</h3>
+            <span class="project-card-meta">Longueuil · 2023</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-2" data-category="bathroom">
+          <img class="project-card-img" src="assets/project-6.jpg" alt="Powder room" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Bathroom</span>
+            <h3>Luxury Powder Room</h3>
+            <span class="project-card-meta">Mont-Royal · 2023</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal" data-category="basement">
+          <img class="project-card-img" src="assets/project-7.jpg" alt="Basement lounge" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Basement</span>
+            <h3>Entertainment Room &amp; Bar</h3>
+            <span class="project-card-meta">Laval · 2022</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-1" data-category="custom">
+          <img class="project-card-img" src="assets/project-8.jpg" alt="Built-in shelving" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Custom</span>
+            <h3>Built-In Library &amp; Office Wall</h3>
+            <span class="project-card-meta">Outremont · 2022</span>
+          </div>
+        </a>
+
+        <a href="project-detail.html" class="project-card reveal reveal-delay-2" data-category="interior">
+          <img class="project-card-img" src="assets/project-9.jpg" alt="Condo renovation" data-label="Project Image" onerror="this.style.display='none';" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-body">
+            <span class="project-tag">Interior</span>
+            <h3>Full Condo Gut Renovation</h3>
+            <span class="project-card-meta">Griffintown · 2022</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-label="Call to action">
+    <div class="container">
+      <span class="eyebrow reveal">Your Project Is Next</span>
+      <h2 class="reveal reveal-delay-1">Let's Build Something Great Together</h2>
+      <p class="reveal reveal-delay-2">See a style or scope that resonates with what you have in mind? Reach out for a free consultation and quote.</p>
+      <div class="btn-group reveal reveal-delay-3">
+        <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Quote</a>
+        <a href="services.html" class="btn btn--secondary-light btn--lg">Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

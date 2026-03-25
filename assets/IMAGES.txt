@@ -1,0 +1,49 @@
+/* 
+  K3P CONSTRUCTION — ASSETS FOLDER
+  =================================
+  Drop your image files into this folder using these exact filenames:
+
+  LOGO (required):
+    logo.png
+
+  HERO IMAGES (one per page):
+    hero-home.jpg
+    hero-about.jpg
+    hero-services.jpg
+    hero-projects.jpg
+    hero-contact.jpg
+
+  ABOUT IMAGES:
+    about-home.jpg
+    about-story.jpg
+    about-why.jpg
+
+  SERVICE IMAGES (one per service card):
+    service-kitchen.jpg
+    service-bathroom.jpg
+    service-basement.jpg
+    service-interior.jpg
+    service-flooring.jpg
+    service-painting.jpg
+    service-contracting.jpg
+    service-custom.jpg
+
+  PROJECT IMAGES (one per project card):
+    project-1.jpg through project-9.jpg
+
+  PROJECT DETAIL PAGE:
+    project-detail-hero.jpg
+
+  GALLERY IMAGES (for project detail page):
+    gallery-1.jpg (displays wide)
+    gallery-2.jpg through gallery-5.jpg
+
+  OPTIONAL:
+    favicon.ico
+
+  RECOMMENDED IMAGE SIZES:
+  - Hero images: 1920×1080px minimum, 16:9 ratio
+  - Service/project cards: 800×600px minimum, 4:3 ratio
+  - Gallery images: 1200×900px minimum
+  - Logo: transparent PNG, height ~90–120px
+*/
